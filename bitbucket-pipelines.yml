@@ -29,7 +29,6 @@ pipelines:
           name: Build, test and analyze on SonarQube Cloud
           caches:
             - maven
-            - sonar
           script:
             - mvn -B verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar
           artifacts:
